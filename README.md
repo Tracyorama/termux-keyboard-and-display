@@ -7,6 +7,8 @@ This is my short guide to my custom Termux look. It covers the keyboard and the 
 This is what I use for this guide.
 
 - Termux. The app where I run everything. Install it from F-Droid or GitHub.
+
+  Do not install Termux from the Google Play Store. That version is old and no longer updated.
 - Gboard. My keyboard. I use it for the background behind the keys and for the extra keys row. Install it from Google Play: https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin
 - `toilet`. Makes big letters from text. Install it with `pkg install toilet`.
 - `lolcat`. Adds rainbow colors to text. Install Ruby first with `pkg install ruby`. Then install `lolcat` with `gem install lolcat`.
