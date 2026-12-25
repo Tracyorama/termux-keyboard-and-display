@@ -40,6 +40,8 @@ My prompt line is my own `PS1` setting, shown under Banners.
 
 You can use any picture you like as your Gboard background. Just make sure the keys stay easy to read over it.
 
+My wallpaper is "Sugar skull girl in tophat" by Elisanth (Bigstock image 38874064). The page for the photo is https://depositphotos.com/photo/sugar-skull-girl-in-tophat-7605762.html
+
 ## Startup message (MOTD)
 
 Termux shows a welcome message when a session opens. It is the Message of the Day (MOTD). I can turn it off in a few ways. The login script from termux-tools shows `$PREFIX/etc/motd` only if `~/.hushlogin` does not exist. Source: https://github.com/termux/termux-tools/blob/master/scripts/login.in
