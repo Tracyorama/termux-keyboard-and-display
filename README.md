@@ -38,10 +38,6 @@ My prompt line is my own `PS1` setting, shown under Banners.
 
 ## Background picture
 
-This is my own Termux screen. It shows the picture behind my Gboard keys.
-
-![My Termux screen](docs/termux-display.png)
-
 You can use any picture you like as your Gboard background. Just make sure the keys stay easy to read over it.
 
 ## Startup message (MOTD)
