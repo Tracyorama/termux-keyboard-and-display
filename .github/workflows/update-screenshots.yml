@@ -1,0 +1,25 @@
+name: Update display screenshots
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-screenshots.yml'
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and commit screenshots
+        run: |
+          mkdir -p docs
+          curl -fsSL -o docs/termux-display.png "https://temp.4d4f16c61d89ec64e760039c4ec50717.r2.cloudflarestorage.com/project_scope/ok_bkBnOA7zWt4E/pr_HH0KLGeox_X0/files/ftf89w4o7ezz.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=7685aa30fee07632b83ea58979a398d0%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T044330Z&X-Amz-Expires=3600&X-Amz-Signature=116f72eff704c91224f1c6276871384a88a622fbf5ebe42a401bd8486e3970d2&X-Amz-SignedHeaders=host&x-id=GetObject"
+          curl -fsSL -o docs/artix-display.png "https://temp.4d4f16c61d89ec64e760039c4ec50717.r2.cloudflarestorage.com/project_scope/ok_bkBnOA7zWt4E/pr_HH0KLGeox_X0/files/q6xohte65jtj.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=7685aa30fee07632b83ea58979a398d0%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261225T044329Z&X-Amz-Expires=3600&X-Amz-Signature=c736a671741981924f878483ed365b5985777bf1184b2327ddce7f29516d09b8&X-Amz-SignedHeaders=host&x-id=GetObject"
+          file docs/termux-display.png docs/artix-display.png
+          git config user.name "Tracy Wells"
+          git config user.email "Tracyorama@criptext.com"
+          git add docs/termux-display.png docs/artix-display.png
+          git rm .github/workflows/update-screenshots.yml
+          git commit -m "Update Termux and Artix display screenshots"
+          git push
