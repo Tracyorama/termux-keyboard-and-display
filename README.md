@@ -39,7 +39,7 @@ Termux shows a welcome message when a session opens. It is the Message of the Da
 - `rm $PREFIX/etc/motd` removes the default MOTD file, so there is no text to show. To undo it, put the file back or reinstall `termux-tools`.
 - Edit `$PREFIX/etc/motd` to change the text or make it empty. To undo it, restore the file or reinstall `termux-tools`.
 
-**to do: which method Tracy uses in his own setup.**
+I think I made a backup copy of the motd file, then emptied or moved the original.
 
 ## My setup
 
