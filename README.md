@@ -31,6 +31,16 @@ My phone wallpaper is "Sugar skull girl in tophat" by Elisanth, Bigstock image 3
 
 **to do: link to the image page.**
 
+## Startup message (MOTD)
+
+Termux shows a welcome message when a session opens. It is the Message of the Day (MOTD). I can turn it off in a few ways. The login script from termux-tools shows `$PREFIX/etc/motd` only if `~/.hushlogin` does not exist. Source: https://github.com/termux/termux-tools/blob/master/scripts/login.in
+
+- `touch ~/.hushlogin` makes an empty file that tells the login script to skip the MOTD for my user. To undo it, run `rm ~/.hushlogin`.
+- `rm $PREFIX/etc/motd` removes the default MOTD file, so there is no text to show. To undo it, put the file back or reinstall `termux-tools`.
+- Edit `$PREFIX/etc/motd` to change the text or make it empty. To undo it, restore the file or reinstall `termux-tools`.
+
+**to do: which method Tracy uses in his own setup.**
+
 ## My setup
 
 - Termux with Artix Linux.
