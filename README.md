@@ -132,5 +132,3 @@ My Termux display.
 ![My Artix display](docs/artix-display.png)
 
 My Artix display.
-
-**to do: Tracy's exact steps for the "Eris" banner (if I want to add them).**
