@@ -41,6 +41,21 @@ Termux shows a welcome message when a session opens. It is the Message of the Da
 
 I think I made a backup copy of the motd file, then emptied or moved the original.
 
+## Banners
+
+I can change the banner that shows above my prompt when Termux opens. The login script runs `~/.termux/motd.sh` if that file exists, and it shows `$PREFIX/etc/motd` only if `~/.termux/motd.sh` does not exist. Source: https://github.com/termux/termux-tools/blob/master/scripts/login.in
+
+### Steps
+
+1. Make a file at `~/.termux/motd.sh`. The login script runs it with bash and makes it executable if needed. Source: https://github.com/termux/termux-tools/blob/master/motds/Makefile.am
+2. Print the banner from that script with `echo` or `printf`. The script can print text, colors, and a logo. Source: the same Termux link.
+3. To add text like `ĦȺɨłɆɍɨs,ꝀȺłłɨsŧɨ!93,93/93!`, put it as plain text in an `echo` line in `~/.termux/motd.sh`, or in `$PREFIX/etc/motd`. The login script shows the text in `$PREFIX/etc/motd` as it is. Source: the login script link.
+4. Open a new Termux session to see the banner. The `~/.hushlogin` file skips this banner too. Source: the login script link.
+
+**to do: Tracy's exact "Tracymux" prompt text and setup.**
+
+**to do: Tracy's exact Thelema banner text and setup.**
+
 ## My setup
 
 - Termux with Artix Linux.
