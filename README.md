@@ -32,7 +32,9 @@ The Parrot Security look on my command line comes from Hax4us' TermuxBlack repo:
 
 Credit for that look goes to Hax4us. I did not copy or relicense their code. Go to their repo for the code and its license.
 
-**to do: Tracy's exact install steps for the look (if I want to add them).**
+The install steps are in Hax4us' TermuxBlack repo. Follow the instructions there.
+
+My prompt line is my own `PS1` setting, shown under Banners.
 
 ## Background picture
 
