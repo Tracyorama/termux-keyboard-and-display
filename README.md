@@ -2,6 +2,18 @@
 
 This is my short guide to my custom Termux look. It covers the keyboard and the display parts that I did not cover in my other termux guides.
 
+## Prerequisites
+
+This is what I use for this guide.
+
+- Termux. The app where I run everything. Install it from F-Droid or GitHub.
+- Gboard. My keyboard. I use it for the background behind the keys and for the extra keys row. Install it from Google Play: https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin
+- `toilet`. Makes big letters from text. Install it with `pkg install toilet`.
+- `lolcat`. Adds rainbow colors to text. Install Ruby first with `pkg install ruby`. Then install `lolcat` with `gem install lolcat`.
+- `figlet`. Another tool that makes big letters from text. This guide uses `toilet`, not `figlet`.
+- `neofetch`. Shows system information with a text logo. I use it for my welcome screen.
+- `proot-distro`. Runs a Linux setup inside Termux. I use it for my Artix Linux setup, and my `pra` alias logs in with `proot-distro login artix`.
+
 ## Keyboard
 
 I use Gboard in Termux, with the extra keys row turned on.
