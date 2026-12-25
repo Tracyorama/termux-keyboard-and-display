@@ -38,9 +38,9 @@ My prompt line is my own `PS1` setting, shown under Banners.
 
 ## Background picture
 
-My phone wallpaper is "Sugar skull girl in tophat" by Elisanth, Bigstock image 38874064. I use it as my phone wallpaper, so it shows behind Gboard.
+This is my own Termux screen. It shows the picture behind my Gboard keys.
 
-This is the page for the photo by Elisanth: https://depositphotos.com/photo/sugar-skull-girl-in-tophat-7605762.html
+![My Termux screen](docs/termux-display.png)
 
 You can use any picture you like as your Gboard background. Just make sure the keys stay easy to read over it.
 
