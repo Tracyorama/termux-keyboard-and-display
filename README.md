@@ -19,9 +19,9 @@ I use Gboard in Termux, with the extra keys row turned on.
 
 ## Command line
 
-The Parrot Security look on my command line comes from aHax4Us' TermuxBlack repo: https://github.com/Hax4us/TermuxBlack
+The Parrot Security look on my command line comes from Hax4us' TermuxBlack repo: https://github.com/Hax4us/TermuxBlack
 
-Credit for that look goes to aHax4Us. I did not copy or relicense their code. Go to their repo for the code and its license.
+Credit for that look goes to Hax4us. I did not copy or relicense their code. Go to their repo for the code and its license.
 
 **to do: Tracy's exact install steps for the look (if I want to add them).**
 
