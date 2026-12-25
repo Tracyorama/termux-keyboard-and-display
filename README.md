@@ -47,4 +47,6 @@ I think I made a backup copy of the motd file, then emptied or moved the origina
 - The `pra` alias. **to do: add what `pra` runs.**
 - The Octocat neofetch welcome and my "Eris" banner. For the welcome screen, see my guide: https://github.com/Tracyorama/Tracyorama/blob/main/termux/GH-ASCII-HOWTO.md
 
+**to do: add my Termux display screenshot here. This is my Termux display. I will add my Artix display after it.**
+
 **to do: Tracy's exact steps for the "Eris" banner (if I want to add them).**
