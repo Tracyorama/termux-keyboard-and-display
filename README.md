@@ -79,8 +79,10 @@ At login, the login script runs the file `~/.termux/motd.sh` if that file exists
 
    ```
    echo 'TracyMux'
-   echo 'ĦȺɨłɆɍɨs,ꝀȺłłɨsŧɨ!93,93/93!'
+   echo 'ĦȺɨłɆɍɨs,ꝀȺłłɨsŧɨ!93,93/93!' | lolcat
    ```
+
+   `lolcat` adds rainbow colors to the text. Its install steps are in Prerequisites.
 
    Special letters and symbols work the same way as plain letters. Paste them between the quotes.
 3. You can print color and styled lettering the same way. The `printf` command can print color codes. You can also print a logo made of text. Source: the same Termux link.
