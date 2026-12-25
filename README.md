@@ -13,7 +13,7 @@ I use Gboard in Termux, with the extra keys row turned on.
 3. You can change the row in `~/.termux/termux.properties`. After Termux v0.66 you can set `extra-keys` and `extra-keys-style` there. Then run `termux-reload-settings` to load the change. (Termux Wiki)
 4. Open Gboard settings: tap the features menu at the top left of the keyboard, then More, then Settings. (Gboard Help)
 
-**to do: Tracy's exact extra keys row layout (the `extra-keys` line).**
+I did not set a custom `extra-keys` line. Every extra-keys line in my `~/.termux/termux.properties` is commented out with `#`, so Termux ignores it and uses its default row. (A line that starts with `#` is a comment.) The extra keys row in my screenshots is that default row. To copy the look, use the "Two rows with more keys" example in the file. It is the closest match to my screenshot.
 
 ### Background picture behind the keys
 
