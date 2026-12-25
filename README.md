@@ -40,7 +40,7 @@ My prompt line is my own `PS1` setting, shown under Banners.
 
 My phone wallpaper is "Sugar skull girl in tophat" by Elisanth, Bigstock image 38874064. I use it as my phone wallpaper, so it shows behind Gboard.
 
-I could not confirm the link to the image page, so I left it out.
+This is the page for the photo by Elisanth: https://depositphotos.com/photo/sugar-skull-girl-in-tophat-7605762.html
 
 You can use any picture you like as your Gboard background. Just make sure the keys stay easy to read over it.
 
