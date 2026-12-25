@@ -74,7 +74,15 @@ At login, the login script runs the file `~/.termux/motd.sh` if that file exists
 
 My own banners:
 
-- The TracyMux banner is the custom text on my prompt line. The prompt line is the line where I type commands. **to do: Tracy's exact TracyMux prompt text and setup.**
+- The TracyMux banner is the custom text on my prompt line. The prompt line is the line where I type commands.
+
+  This is the value of `PS1` that makes the TracyMux prompt. I set it in `~/.bashrc`:
+
+  ```
+  \[\e[1;34m\]\e[92m\]┌──(\e[37m\]\e[33m\]Tracy\e[m\]\e[37m\]💀️\e[92m\]\e[33m\]Mux\e[m\]\e[92m\])-\e[0m\]\e[92m\][\e[0m\]\e[37m\]~\e[0m\]\e[92m\]]\e[0m\]\e[0m\]\e[92m\]\w\n└─≽
+  ```
+
+  `\w` shows the current folder. The special codes like `\e[92m` set text colors. You can swap this style for any colors you want.
 - The Thelema banner uses styled letters. **to do: Tracy's exact Thelema banner text and setup.**
 
 To see your own prompt, run `echo "$PS1"` in the shell and copy what it prints. `PS1` is the shell variable that holds the text of the prompt line. A shell variable is a named value the shell keeps. In bash, you can set `PS1` in `~/.bashrc`, the file bash reads when it starts.
