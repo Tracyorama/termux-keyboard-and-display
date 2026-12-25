@@ -85,7 +85,13 @@ My own banners:
   ```
 
   `\w` shows the current folder. The special codes like `\e[92m` set text colors. You can swap this style for any colors you want.
-- The Thelema banner uses styled letters. **to do: Tracy's exact Thelema banner text and setup.**
+- The Thelema banner shows the word θελημα in big rainbow letters. θελημα is Greek for will. Type it with Greek letters, not English ones. I put this line in `~/.bashrc`:
+
+  ```
+  toilet -f big θελημα -F gay | lolcat
+  ```
+
+  `toilet` makes the big letters. `-f big` picks the letter style. `lolcat` adds the rainbow colors. In my `~/.bashrc`, this line and my Eris echo line sit before `neofetch --ascii ~/kallisti.txt`. Bash reads `~/.bashrc` when it starts, so the banner shows each time Termux starts.
 
 To see your own prompt, run `echo "$PS1"` in the shell and copy what it prints. `PS1` is the shell variable that holds the text of the prompt line. A shell variable is a named value the shell keeps. In bash, you can set `PS1` in `~/.bashrc`, the file bash reads when it starts.
 
