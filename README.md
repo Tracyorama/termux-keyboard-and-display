@@ -13,9 +13,18 @@ I use Gboard in Termux, with the extra keys row turned on.
 3. You can change the row in `~/.termux/termux.properties`. After Termux v0.66 you can set `extra-keys` and `extra-keys-style` there. Then run `termux-reload-settings` to load the change. (Termux Wiki)
 4. Open Gboard settings: tap the features menu at the top left of the keyboard, then More, then Settings. (Gboard Help)
 
-**to do: Tracy's exact Gboard settings.**
-
 **to do: Tracy's exact extra keys row layout (the `extra-keys` line).**
+
+### Background picture behind the keys
+
+The picture behind my keys is a Gboard theme setting, not a Termux setting. First, my keyboard itself must be set to Gboard. To check, open the phone Settings app, then System, then Languages & input, then Virtual Keyboard, and pick Gboard. (Gboard Help: https://support.google.com/gboard/answer/6102154)
+
+1. Open an app where I can type, like Gmail or Keep.
+2. Tap a text area to open the keyboard.
+3. At the top of the keyboard, tap Menu, then Theme.
+4. Pick a theme that has a background, like a photo or a color. Then tap Apply.
+
+I can also open Theme from the phone Settings app: Settings, System, Languages & input, Virtual Keyboard, Gboard, Theme. (Gboard Help)
 
 ## Command line
 
@@ -67,6 +76,8 @@ My own banners:
 
 - The TracyMux banner is the custom text on my prompt line. The prompt line is the line where I type commands. **to do: Tracy's exact TracyMux prompt text and setup.**
 - The Thelema banner uses styled letters. **to do: Tracy's exact Thelema banner text and setup.**
+
+To see your own prompt, run `echo "$PS1"` in the shell and copy what it prints. `PS1` is the shell variable that holds the text of the prompt line. A shell variable is a named value the shell keeps. In bash, you can set `PS1` in `~/.bashrc`, the file bash reads when it starts.
 
 ## My setup
 
