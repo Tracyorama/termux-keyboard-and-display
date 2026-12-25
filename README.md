@@ -43,18 +43,30 @@ I think I made a backup copy of the motd file, then emptied or moved the origina
 
 ## Banners
 
-I can change the banner that shows above my prompt when Termux opens. The login script runs `~/.termux/motd.sh` if that file exists, and it shows `$PREFIX/etc/motd` only if `~/.termux/motd.sh` does not exist. Source: https://github.com/termux/termux-tools/blob/master/scripts/login.in
+I can choose the words that show above my prompt when Termux opens. That is my banner. Anyone can make one. You can put any words you want in your banner, in any language. You can also add color or styled letters in the same way.
+
+At login, the login script runs the file `~/.termux/motd.sh` if that file exists. If it does not exist, Termux shows the file `$PREFIX/etc/motd` instead. Source: https://github.com/termux/termux-tools/blob/master/scripts/login.in
 
 ### Steps
 
-1. Make a file at `~/.termux/motd.sh`. The login script runs it with bash and makes it executable if needed. Source: https://github.com/termux/termux-tools/blob/master/motds/Makefile.am
-2. Print the banner from that script with `echo` or `printf`. The script can print text, colors, and a logo. Source: the same Termux link.
-3. To add text like `ĦȺɨłɆɍɨs,ꝀȺłłɨsŧɨ!93,93/93!`, put it as plain text in an `echo` line in `~/.termux/motd.sh`, or in `$PREFIX/etc/motd`. The login script shows the text in `$PREFIX/etc/motd` as it is. Source: the login script link.
-4. Open a new Termux session to see the banner. The `~/.hushlogin` file skips this banner too. Source: the login script link.
+1. Pick where to put your banner. For a script, make a file at `~/.termux/motd.sh`. The login script runs it with bash and makes it runnable if needed. Source: https://github.com/termux/termux-tools/blob/master/motds/Makefile.am
+2. Put the words you want in that file on an `echo` line. The `echo` command prints words on the screen. For example:
 
-**to do: Tracy's exact "Tracymux" prompt text and setup.**
+   ```
+   echo 'TracyMux'
+   echo 'ĦȺɨłɆɍɨs,ꝀȺłłɨsŧɨ!93,93/93!'
+   ```
 
-**to do: Tracy's exact Thelema banner text and setup.**
+   Special letters and symbols work the same way as plain letters. Paste them between the quotes.
+3. You can print color and styled lettering the same way. The `printf` command can print color codes. You can also print a logo made of text. Source: the same Termux link.
+4. To use plain words without a script, put them in `$PREFIX/etc/motd` instead. Termux shows that file as it is. Termux uses that file only when `~/.termux/motd.sh` does not exist.
+5. Save the file. Open a new Termux session to see your banner. The banner shows when a session opens, so a session that is already open does not change.
+6. To undo a `~/.termux/motd.sh` banner, delete that file, or empty it. Termux then goes back to `$PREFIX/etc/motd`. To undo a change to `$PREFIX/etc/motd`, restore the file or reinstall `termux-tools`. The file `~/.hushlogin` also skips the banner. Source: the login script link.
+
+My own banners:
+
+- The TracyMux banner is the custom text on my prompt line. The prompt line is the line where I type commands. **to do: Tracy's exact TracyMux prompt text and setup.**
+- The Thelema banner uses styled letters. **to do: Tracy's exact Thelema banner text and setup.**
 
 ## My setup
 
