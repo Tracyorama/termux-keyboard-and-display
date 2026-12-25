@@ -62,6 +62,12 @@ I can change the banner that shows above my prompt when Termux opens. The login 
 - The `pra` alias. **to do: add what `pra` runs.**
 - The Octocat neofetch welcome and my "Eris" banner. For the welcome screen, see my guide: https://github.com/Tracyorama/Tracyorama/blob/main/termux/GH-ASCII-HOWTO.md
 
-**to do: add my Termux display screenshot here. This is my Termux display. I will add my Artix display after it.**
+![My Termux display](docs/termux-display.png)
+
+My Termux display.
+
+![My Artix display](docs/artix-display.png)
+
+My Artix display.
 
 **to do: Tracy's exact steps for the "Eris" banner (if I want to add them).**
