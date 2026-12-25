@@ -10,7 +10,7 @@ This is what I use for this guide.
 - Gboard. My keyboard. I use it for the background behind the keys and for the extra keys row. Install it from Google Play: https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin
 - `toilet`. Makes big letters from text. Install it with `pkg install toilet`.
 - `lolcat`. Adds rainbow colors to text. Install Ruby first with `pkg install ruby`. Then install `lolcat` with `gem install lolcat`.
-- `figlet`. Another tool that makes big letters from text. This guide uses `toilet`, not `figlet`.
+- `figlet`. Makes the big TracyMux letters for my welcome. Install it with `pkg install figlet`.
 - `neofetch`. Shows system information with a text logo. I use it for my welcome screen.
 - `proot-distro`. Runs a Linux setup inside Termux. I use it for my Artix Linux setup, and my `pra` alias logs in with `proot-distro login artix`.
 
@@ -97,6 +97,14 @@ My own banners:
   ```
 
   `\w` shows the current folder. The special codes like `\e[92m` set text colors. You can swap this style for any colors you want.
+
+  My welcome banner also uses `figlet` in `~/.bashrc` to make the big TracyMux letters:
+
+  ```
+  figlet -f standard TracyMux | lolcat
+  ```
+
+  `figlet` makes the big letters. `-f standard` picks the letter style. `lolcat` adds the rainbow colors.
 - The Thelema banner shows the word θελημα in big rainbow letters. θελημα is Greek for will. Type it with Greek letters, not English ones. I put this line in `~/.bashrc`:
 
   ```
