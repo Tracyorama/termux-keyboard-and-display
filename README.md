@@ -92,7 +92,7 @@ To see your own prompt, run `echo "$PS1"` in the shell and copy what it prints. 
 ## My setup
 
 - Termux with Artix Linux.
-- The `pra` alias. **to do: add what `pra` runs.**
+- `pra` is my alias for `proot-distro login archlinux`. An alias is a short name for a command. I type it to log in to the Linux setup I run inside Termux.
 - The Octocat neofetch welcome and my "Eris" banner. For the welcome screen, see my guide: https://github.com/Tracyorama/Tracyorama/blob/main/termux/GH-ASCII-HOWTO.md
 
 ![My Termux display](docs/termux-display.png)
